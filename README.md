@@ -1,51 +1,257 @@
-# ACDYON Technologies - StockFlow
+# 📦 StockFlow
 
-> Premium, interactive Inventory Management SaaS platform with real-time stock tracking, automated alerts, predictive replenishment analytics, supplier management, and an interactive dashboard.
+### Premium Inventory Management SaaS Platform
 
-## 🚀 Key Features
+> A modern, responsive inventory management experience designed to make stock tracking, analytics, orders, and business insights simple, visual, and interactive.
 
-- **Interactive Product Showcase**: Dynamic, responsive product tour featuring real-time interactive simulation.
-- **Real-Time Analytics & KPIs**: Instant calculation of total SKUs, active stock values, restock alerts, and order metrics.
-- **Connected Product Story**: Visual narrative showing real-time supply chain connectivity and automation flows.
-- **Inventory Intelligence**: Low stock notifications, automated replenishment suggestions, and supplier tracking.
-- **Modern Dashboard View**: Complete dashboard layout with tabbed views for Overview, Inventory, Analytics, Orders, Suppliers, Notifications, and Settings.
-- **Responsive & Dark/Light Theme**: Built with Tailwind CSS, supporting dark/light mode toggles and responsive layouts.
-- **Command Palette & Fast Actions**: Quick keyboard navigation (`Ctrl+K` / `Cmd+K`) and quick restock modals.
+<p align="center">
+  <a href="https://stockflow-acdyon.vercel.app/">
+    <strong>🚀 Live Demo</strong>
+  </a>
+</p>
 
-## 🛠️ Tech Stack
+---
 
-- **Framework**: React 19 + TypeScript + Vite
-- **Styling**: Tailwind CSS + Lucide Icons + Custom CSS animations
-- **State Management**: React Context (ThemeContext, AuthContext)
-- **Linting & Tooling**: Oxlint + PostCSS
+## ✨ Overview
 
-## 📦 Getting Started
+**StockFlow** is a modern inventory management platform designed around a premium SaaS experience.
 
-### Prerequisites
-- Node.js (v18 or higher)
-- npm / yarn / pnpm
+Instead of presenting the product as a traditional static dashboard, StockFlow uses interactive product demonstrations, scroll-driven storytelling, animated analytics, responsive layouts, and meaningful micro-interactions to communicate the product experience.
 
-### Installation
+The project focuses on three things:
 
-```bash
-# Clone the repository
-git clone https://github.com/22230902mani/ACDYON-TECHNOLOGIES-1.git
+- 🎯 Clear product communication
+- ⚡ Smooth and purposeful interactions
+- 📱 Responsive experience across desktop and mobile
 
-# Navigate into directory
-cd ACDYON-TECHNOLOGIES-1
+---
 
-# Install dependencies
-npm install
+## 🚀 Live Demo
 
-# Run the development server
-npm run dev
-```
+🌐 **Live Application:**  
+https://stockflow-acdyon.vercel.app/
 
-### Build for Production
+---
 
-```bash
-npm run build
-```
+## 🎯 Key Features
 
-## 📄 License
-MIT License
+### 🏠 Premium Landing Page
+
+- Cinematic hero section
+- Scroll-driven product storytelling
+- Interactive product showcase
+- Animated feature sections
+- Connected visual storytelling
+- Responsive design
+- Animated CTA sections
+
+### 📊 Dashboard
+
+- Inventory overview
+- KPI statistics
+- Animated data visualization
+- Stock insights
+- Recent activity
+- Responsive dashboard layout
+
+### 📦 Inventory Management
+
+- Product listing
+- Product search
+- Stock monitoring
+- Low-stock indicators
+- Product status visualization
+- Add / Edit / Delete interactions
+
+### 🛒 Order Management
+
+- Order tracking
+- Order status visualization
+- Order lifecycle
+- Interactive order details
+- Responsive order interface
+
+### 🚚 Supplier Management
+
+- Supplier management
+- Supplier information
+- Search and filtering
+- Add / Edit / Delete interactions
+
+### 📈 Analytics
+
+- Interactive charts
+- Animated metrics
+- Inventory insights
+- Business performance visualization
+- Responsive data presentation
+
+### 🔔 Notifications
+
+- Notification panel
+- Unread indicators
+- Animated notifications
+- Read/unread interactions
+- Toast feedback
+
+### 👤 Authentication
+
+- Sign Up
+- Sign In
+- Form validation
+- Password visibility
+- Loading states
+- Success states
+- Error feedback
+- Animated authentication transitions
+
+---
+
+# 🎨 UI & Animation
+
+StockFlow uses animation as part of the product experience rather than as decoration.
+
+### Scroll-driven interactions
+
+Sections respond to the user's scrolling through:
+
+- Scroll reveals
+- Sticky product sections
+- Progressive storytelling
+- Animated connector lines
+- Product UI transitions
+- Timeline progression
+- Chart animations
+- Number count-ups
+
+### Micro-interactions
+
+Interactive elements provide feedback through:
+
+- Hover states
+- Press states
+- Focus states
+- Loading states
+- Success states
+- Modal transitions
+- Dropdown transitions
+- Navigation transitions
+
+### Responsive animations
+
+The interaction model adapts to the device.
+
+**Desktop**
+
+- Hover
+- Mouse interaction
+- Scroll
+- Click
+
+**Mobile**
+
+- Tap
+- Press
+- Scroll
+- Touch-friendly navigation
+
+---
+
+# 🧩 Design System
+
+StockFlow uses a clean premium light-mode visual system.
+
+| Color | Hex |
+|---|---|
+| Orange | `#F97316` |
+| Dark Orange | `#EA580C` |
+| Green | `#16A34A` |
+| Blue | `#2563EB` |
+| Dark Navy | `#0F172A` |
+| White | `#FFFFFF` |
+| Background | `#F8FAFC` |
+| Border | `#E2E8F0` |
+
+The same visual language is maintained across the landing page, authentication, and dashboard.
+
+---
+
+# 🛠️ Tech Stack
+
+### Frontend
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+
+### Animation
+
+- Framer Motion
+
+### Icons
+
+- Lucide React
+
+### Data Visualization
+
+- SVG / Chart-based visualizations
+
+### Deployment
+
+- Vercel
+
+### Version Control
+
+- Git
+- GitHub
+
+---
+
+# 📱 Responsive Design
+
+StockFlow is designed and tested across:
+
+- 📱 Mobile — 390px / 430px
+- 📱 Tablet — 768px
+- 💻 Laptop — 1024px / 1280px
+- 🖥️ Desktop — 1440px+
+
+The interface adapts:
+
+- Navigation
+- Sidebar
+- Tables
+- Charts
+- Product previews
+- Connector animations
+- Timelines
+- Modals
+- Authentication forms
+
+No important functionality depends only on hover.
+
+---
+
+# 🏗️ Project Structure
+
+```text
+StockFlow/
+│
+├── public/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── views/
+│   ├── animations/
+│   ├── hooks/
+│   ├── assets/
+│   └── ...
+│
+├── DECISIONS.md
+├── README.md
+├── package.json
+├── vite.config.ts
+├── tailwind.config.*
+└── tsconfig.json
