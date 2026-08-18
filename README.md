@@ -1,257 +1,56 @@
-# 📦 StockFlow
+# 🚀 STOCKFLOW — Premium Inventory Intelligence Platform
 
-### Premium Inventory Management SaaS Platform
+<div align="center">
 
-> A modern, responsive inventory management experience designed to make stock tracking, analytics, orders, and business insights simple, visual, and interactive.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:F97316&height=240&section=header&text=STOCKFLOW&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Premium%20Inventory%20Management%20Platform&descAlignY=60&descSize=20" />
 
-<p align="center">
-  <a href="https://stockflow-acdyon.vercel.app/">
-    <strong>🚀 Live Demo</strong>
-  </a>
-</p>
+<br/>
 
----
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=26&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=800&lines=Smart+Inventory+Management;Interactive+SaaS+Experience;Real-Time+Stock+Intelligence;Analytics+%7C+Orders+%7C+Suppliers;Built+With+React+%2B+TypeScript" />
 
-## ✨ Overview
+<br/><br/>
 
-**StockFlow** is a modern inventory management platform designed around a premium SaaS experience.
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-F97316?style=for-the-badge&logo=vercel&logoColor=white)](https://stockflow-acdyon.vercel.app/)
 
-Instead of presenting the product as a traditional static dashboard, StockFlow uses interactive product demonstrations, scroll-driven storytelling, animated analytics, responsive layouts, and meaningful micro-interactions to communicate the product experience.
+[![GitHub](https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/22230902mani/ACDYON-TECHNOLOGIES-1)
 
-The project focuses on three things:
+[![React](https://img.shields.io/badge/Frontend-React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB)]()
 
-- 🎯 Clear product communication
-- ⚡ Smooth and purposeful interactions
-- 📱 Responsive experience across desktop and mobile
+[![TypeScript](https://img.shields.io/badge/Language-TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6)]()
 
----
+[![Vite](https://img.shields.io/badge/Build-Vite-0F172A?style=for-the-badge&logo=vite&logoColor=646CFF)]()
 
-## 🚀 Live Demo
+[![Tailwind](https://img.shields.io/badge/UI-Tailwind%20CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)]()
 
-🌐 **Live Application:**  
-https://stockflow-acdyon.vercel.app/
+</div>
 
 ---
 
-## 🎯 Key Features
+# 🧠 System Overview
 
-### 🏠 Premium Landing Page
+**StockFlow** is a premium inventory management SaaS platform designed to make inventory operations more visual, interactive, and intuitive.
 
-- Cinematic hero section
-- Scroll-driven product storytelling
-- Interactive product showcase
-- Animated feature sections
-- Connected visual storytelling
-- Responsive design
-- Animated CTA sections
+Instead of relying on a conventional static dashboard, StockFlow combines:
 
-### 📊 Dashboard
+- 📦 Inventory Management
+- 📊 Business Analytics
+- 🛒 Order Management
+- 🚚 Supplier Management
+- 🔔 Notifications
+- 👤 User Profiles
+- 🎨 Premium UI/UX
+- ⚡ Scroll-Driven Interactions
+- 📱 Responsive Design
 
-- Inventory overview
-- KPI statistics
-- Animated data visualization
-- Stock insights
-- Recent activity
-- Responsive dashboard layout
-
-### 📦 Inventory Management
-
-- Product listing
-- Product search
-- Stock monitoring
-- Low-stock indicators
-- Product status visualization
-- Add / Edit / Delete interactions
-
-### 🛒 Order Management
-
-- Order tracking
-- Order status visualization
-- Order lifecycle
-- Interactive order details
-- Responsive order interface
-
-### 🚚 Supplier Management
-
-- Supplier management
-- Supplier information
-- Search and filtering
-- Add / Edit / Delete interactions
-
-### 📈 Analytics
-
-- Interactive charts
-- Animated metrics
-- Inventory insights
-- Business performance visualization
-- Responsive data presentation
-
-### 🔔 Notifications
-
-- Notification panel
-- Unread indicators
-- Animated notifications
-- Read/unread interactions
-- Toast feedback
-
-### 👤 Authentication
-
-- Sign Up
-- Sign In
-- Form validation
-- Password visibility
-- Loading states
-- Success states
-- Error feedback
-- Animated authentication transitions
-
----
-
-# 🎨 UI & Animation
-
-StockFlow uses animation as part of the product experience rather than as decoration.
-
-### Scroll-driven interactions
-
-Sections respond to the user's scrolling through:
-
-- Scroll reveals
-- Sticky product sections
-- Progressive storytelling
-- Animated connector lines
-- Product UI transitions
-- Timeline progression
-- Chart animations
-- Number count-ups
-
-### Micro-interactions
-
-Interactive elements provide feedback through:
-
-- Hover states
-- Press states
-- Focus states
-- Loading states
-- Success states
-- Modal transitions
-- Dropdown transitions
-- Navigation transitions
-
-### Responsive animations
-
-The interaction model adapts to the device.
-
-**Desktop**
-
-- Hover
-- Mouse interaction
-- Scroll
-- Click
-
-**Mobile**
-
-- Tap
-- Press
-- Scroll
-- Touch-friendly navigation
-
----
-
-# 🧩 Design System
-
-StockFlow uses a clean premium light-mode visual system.
-
-| Color | Hex |
-|---|---|
-| Orange | `#F97316` |
-| Dark Orange | `#EA580C` |
-| Green | `#16A34A` |
-| Blue | `#2563EB` |
-| Dark Navy | `#0F172A` |
-| White | `#FFFFFF` |
-| Background | `#F8FAFC` |
-| Border | `#E2E8F0` |
-
-The same visual language is maintained across the landing page, authentication, and dashboard.
-
----
-
-# 🛠️ Tech Stack
-
-### Frontend
-
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-
-### Animation
-
-- Framer Motion
-
-### Icons
-
-- Lucide React
-
-### Data Visualization
-
-- SVG / Chart-based visualizations
-
-### Deployment
-
-- Vercel
-
-### Version Control
-
-- Git
-- GitHub
-
----
-
-# 📱 Responsive Design
-
-StockFlow is designed and tested across:
-
-- 📱 Mobile — 390px / 430px
-- 📱 Tablet — 768px
-- 💻 Laptop — 1024px / 1280px
-- 🖥️ Desktop — 1440px+
-
-The interface adapts:
-
-- Navigation
-- Sidebar
-- Tables
-- Charts
-- Product previews
-- Connector animations
-- Timelines
-- Modals
-- Authentication forms
-
-No important functionality depends only on hover.
-
----
-
-# 🏗️ Project Structure
+The platform is designed around a connected product experience where users can move from:
 
 ```text
-StockFlow/
-│
-├── public/
-│
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── views/
-│   ├── animations/
-│   ├── hooks/
-│   ├── assets/
-│   └── ...
-│
-├── DECISIONS.md
-├── README.md
-├── package.json
-├── vite.config.ts
-├── tailwind.config.*
-└── tsconfig.json
+Discover
+   ↓
+Track
+   ↓
+Detect
+   ↓
+Analyze
+   ↓
+Act
